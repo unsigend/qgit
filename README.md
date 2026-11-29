@@ -1,6 +1,24 @@
+<p align="center">
+  <img src="assets/logo.png" alt="qgit logo" width="380"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/license-GPLv3-blue" alt="GPLv3" />
+  <img src="https://img.shields.io/badge/version-0.1.0-orange" alt="0.1.0" />
+  <img src="https://img.shields.io/badge/language-C11-red" alt="C11" />
+  <img src="https://img.shields.io/badge/git-compatible-success" alt="Git compatible" />
+</p>
+
 # qgit
 
 qgit is a simplified Git like version control system written in C. It is rebuilt based on Git v1.0.0 with a reduced implementation aimed at exploring Git core internals. It supports common repository workflows and stays compatible with Git repositories.
+
+| Property | Value |
+| :--- | :--- |
+| Language | C11 |
+| License | [GPLv3](LICENSE) |
+| Dependencies | OpenSSL, zlib |
+| Output | `build/bin/qgit` |
 
 ## Table of Contents
 
